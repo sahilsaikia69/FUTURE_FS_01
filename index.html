@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sahil Saikia - Master of Computer Applications (MCA) student portfolio. Web Developer, Programmer, and Tech Enthusiast.">
+  <meta name="keywords" content="Sahil Saikia, MCA, Portfolio, Web Developer, Programmer, Jagannath Barooah University, Jorhat, Assam">
+  <meta name="author" content="Sahil Saikia">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sahil Saikia | Professional Portfolio">
+  <meta property="og:description" content="Explore the academic background, skills, and projects of Sahil Saikia, an MCA student specializing in software and web development.">
+  
+  <title>Sahil Saikia | Professional Portfolio</title>
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="#home" class="logo">Sahil<span class="gradient-text">.S</span></a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active" id="nav-link-home">Home</a>
+        <a href="#about" class="nav-link" id="nav-link-about">About</a>
+        <a href="#skills" class="nav-link" id="nav-link-skills">Skills</a>
+        <a href="#projects" class="nav-link" id="nav-link-projects">Projects</a>
+        <a href="#contact" class="nav-link" id="nav-link-contact">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme">
+          <i class="fa-solid fa-moon"></i>
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        
+        <button class="hamburger" id="hamburger" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <section class="hero section" id="home">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <span class="badge">Available for Internships</span>
+        <h1 class="hero-title">Hi, I'm <span class="gradient-text">Sahil Saikia</span></h1>
+        <div class="hero-subtitle">
+          <span>MCA Student &amp;&nbsp;</span>
+          <span class="gradient-text" id="typing-text"></span>
+        </div>
+        <p class="hero-desc">
+          A passionate Master of Computer Applications student specializing in modern web technologies, core computing principles, and software engineering. Dedicated to building clean, accessible, and high-performance digital solutions.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary" id="hero-btn-contact">
+            <i class="fa-solid fa-paper-plane"></i> Get In Touch
+          </a>
+          <a href="#about" class="btn btn-secondary" id="hero-btn-about">
+            <i class="fa-solid fa-circle-info"></i> Know More
+          </a>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="hero-svg-wrapper">
+          <!-- Premium Coding / Terminal SVG Illustration -->
+          <svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Main IDE Window Frame -->
+            <rect x="50" y="80" width="400" height="290" rx="16" fill="#0f172a" stroke="url(#paint0_linear)" stroke-width="2" />
+            
+            <!-- Header bar -->
+            <rect x="50" y="80" width="400" height="40" rx="16" fill="#1e293b" />
+            <rect x="50" y="104" width="400" height="16" fill="#1e293b" />
+            
+            <!-- Window controls (red, yellow, green dots) -->
+            <circle cx="80" cy="100" r="6" fill="#ef4444" />
+            <circle cx="100" cy="100" r="6" fill="#f59e0b" />
+            <circle cx="120" cy="100" r="6" fill="#10b981" />
+            
+            <!-- Tab representation -->
+            <path d="M150 120H250L240 90H160L150 120Z" fill="#0f172a" />
+            <text x="175" y="108" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="10" font-weight="600">index.js</text>
+            
+            <!-- IDE Code Lines -->
+            <!-- Line 1: const developer = { -->
+            <text x="80" y="155" fill="#f43f5e" font-family="monospace" font-size="12">const</text>
+            <text x="125" y="155" fill="#38bdf8" font-family="monospace" font-size="12">developer</text>
+            <text x="195" y="155" fill="#f43f5e" font-family="monospace" font-size="12">=</text>
+            <text x="210" y="155" fill="#f3f4f6" font-family="monospace" font-size="12">{</text>
+            
+            <!-- Line 2: name: 'Sahil Saikia', -->
+            <text x="100" y="175" fill="#a78bfa" font-family="monospace" font-size="12">name:</text>
+            <text x="145" y="175" fill="#34d399" font-family="monospace" font-size="12">'Sahil Saikia'</text>
+            <text x="235" y="175" fill="#f3f4f6" font-family="monospace" font-size="12">,</text>
+            
+            <!-- Line 3: role: 'MCA Student', -->
+            <text x="100" y="195" fill="#a78bfa" font-family="monospace" font-size="12">role:</text>
+            <text x="145" y="195" fill="#34d399" font-family="monospace" font-size="12">'MCA Student'</text>
+            <text x="235" y="195" fill="#f3f4f6" font-family="monospace" font-size="12">,</text>
+            
+            <!-- Line 4: skills: ['JS', 'CSS', 'SQL'], -->
+            <text x="100" y="215" fill="#a78bfa" font-family="monospace" font-size="12">skills:</text>
+            <text x="155" y="215" fill="#f3f4f6" font-family="monospace" font-size="12">[</text>
+            <text x="165" y="215" fill="#fb923c" font-family="monospace" font-size="12">'JS'</text>
+            <text x="200" y="215" fill="#f3f4f6" font-family="monospace" font-size="12">,</text>
+            <text x="215" y="215" fill="#fb923c" font-family="monospace" font-size="12">'CSS'</text>
+            <text x="255" y="215" fill="#f3f4f6" font-family="monospace" font-size="12">,</text>
+            <text x="270" y="215" fill="#fb923c" font-family="monospace" font-size="12">'SQL'</text>
+            <text x="310" y="215" fill="#f3f4f6" font-family="monospace" font-size="12">],</text>
+            
+            <!-- Line 5: focus: 'Web & Core CS' -->
+            <text x="100" y="235" fill="#a78bfa" font-family="monospace" font-size="12">focus:</text>
+            <text x="155" y="235" fill="#34d399" font-family="monospace" font-size="12">'Web &amp; Core CS'</text>
+            
+            <!-- Line 6: }; -->
+            <text x="80" y="255" fill="#f3f4f6" font-family="monospace" font-size="12">};</text>
+            
+            <!-- Line 7: developer.buildFuture(); -->
+            <text x="80" y="285" fill="#38bdf8" font-family="monospace" font-size="12">developer</text>
+            <text x="145" y="285" fill="#f3f4f6" font-family="monospace" font-size="12">.</text>
+            <text x="155" y="285" fill="#fbbf24" font-family="monospace" font-size="12">buildFuture</text>
+            <text x="235" y="285" fill="#f3f4f6" font-family="monospace" font-size="12">();</text>
+            
+            <!-- Glowing status bar inside IDE -->
+            <rect x="50" y="340" width="400" height="30" rx="0" fill="#1e293b" />
+            <circle cx="70" cy="355" r="4" fill="#34d399" />
+            <text x="82" y="358" fill="#64748b" font-family="'Inter', sans-serif" font-size="9" font-weight="600">UTF-8  |  Prettier  |  Git Main</text>
+            
+            <!-- Decorative floating graphics -->
+            <!-- Floating DB Cylinder -->
+            <g transform="translate(380, 260) scale(0.9)" opacity="0.85">
+              <rect x="5" y="20" width="40" height="40" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="2" />
+              <ellipse cx="25" cy="28" rx="12" ry="4" fill="none" stroke="#38bdf8" stroke-width="2" />
+              <path d="M13 28V38C13 40.2 18.4 42 25 42C31.6 42 37 40.2 37 38V28" fill="none" stroke="#38bdf8" stroke-width="2" />
+              <path d="M13 38V48C13 50.2 18.4 52 25 52C31.6 52 37 50.2 37 48V38" fill="none" stroke="#38bdf8" stroke-width="2" />
+            </g>
+            
+            <!-- Floating Bracket Orbit -->
+            <circle cx="100" cy="380" r="30" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="4 4" />
+            <text x="88" y="388" fill="#8b5cf6" font-family="'Outfit', sans-serif" font-size="22" font-weight="bold">&lt;/&gt;</text>
+            
+            <!-- Floating Gear Icon (Settings/Algorithms) -->
+            <g transform="translate(350, 60)" opacity="0.9">
+              <circle cx="20" cy="20" r="14" fill="#0f172a" stroke="#6366f1" stroke-width="2" />
+              <path d="M20 10V13M20 27V30M10 20H13M27 20H30M13 13L15 15M25 25L27 27M13 27L15 25M25 13L27 15" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round" />
+            </g>
+            
+            <!-- Linear Gradients Definition -->
+            <defs>
+              <linearGradient id="paint0_linear" x1="50" y1="80" x2="450" y2="370" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6366f1" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ABOUT ME SECTION
+       ========================================================================== -->
+  <section class="about section reveal" id="about">
+    <h2 class="section-title">About Me</h2>
+    
+    <div class="about-grid">
+      <div class="about-info">
+        <p class="about-text">
+          I am currently pursuing my <strong>Master of Computer Applications (MCA)</strong>. I hold a solid foundation in computer applications with a Bachelor of Computer Applications degree. My passion lies in understanding how data architectures and user interfaces interact to create meaningful digital experiences.
+        </p>
+        <p class="about-text">
+          I enjoy solving programmatic problems, experimenting with web technologies, and working on collaborative development teams. My academic journey has trained me in data structures, mathematical thinking, and modern software paradigms.
+        </p>
+        
+        <div class="about-highlights">
+          <div class="glass-card highlight-box">
+            <span class="highlight-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+            <span class="highlight-num">MCA</span>
+            <span class="highlight-label">Post Grad Studies</span>
+          </div>
+          
+          <div class="glass-card highlight-box">
+            <span class="highlight-icon"><i class="fa-solid fa-code-commit"></i></span>
+            <span class="highlight-num">10+</span>
+            <span class="highlight-label">Academic Projects</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Education Timeline -->
+      <div class="timeline-container">
+        <h3 style="margin-bottom: 2rem; font-size: 1.5rem; letter-spacing: -0.5px;">Education Timeline</h3>
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h4 class="timeline-title">Master of Computer Applications (MCA)</h4>
+                <div class="timeline-org">Post Graduation / Ongoing</div>
+              </div>
+              <span class="timeline-date">Current</span>
+            </div>
+            <p class="timeline-desc">
+              Focusing on advanced computer science topics, cloud systems, advanced database designs, machine learning integration, and enterprise software engineering architectures.
+            </p>
+          </div>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h4 class="timeline-title">Bachelor of Computer Applications (BCA)</h4>
+                <div class="timeline-org">Jagannath Barooah University, Jorhat</div>
+              </div>
+              <span class="timeline-date">2022 - 2025</span>
+            </div>
+            <p class="timeline-desc">
+              Acquired a comprehensive core understanding of computer systems, networks, algorithms, and application logic.
+            </p>
+            <ul class="timeline-bullets">
+              <li>Acquired knowledge in web development technologies, including HTML, CSS, and JavaScript, enabling the creation of responsive websites.</li>
+              <li>Gained a solid foundation in scientific principles through rigorous coursework.</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h4 class="timeline-title">Higher Secondary (Science)</h4>
+                <div class="timeline-org">Concept Junior College, Titabar</div>
+              </div>
+              <span class="timeline-date">2020 - 2022</span>
+            </div>
+            <p class="timeline-desc">
+              Specialized in science stream with core scientific and logical disciplines.
+            </p>
+            <ul class="timeline-bullets">
+              <li>Developed teamwork abilities through collaborative projects and group presentations in science subjects.</li>
+              <li>Gained a solid foundation in mathematics, chemistry, and physics.</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h4 class="timeline-title">Class X Passed</h4>
+                <div class="timeline-org">Greenfield Academy, Titabar</div>
+              </div>
+              <span class="timeline-date">2019 - 2020</span>
+            </div>
+            <p class="timeline-desc">
+              Completed matriculation under state curriculum.
+            </p>
+            <ul class="timeline-bullets">
+              <li>Mastered the fundamentals of mathematics, honing skills in algebra, geometry, and statistics through extensive coursework.</li>
+              <li>Applied critical thinking to solve complex problems in chemistry, exploring the nature of matter and chemical reactions.</li>
+              <li>Engaged in practical physics experiments, reinforcing theoretical concepts through hands-on application.</li>
+              <li>Collaborated on interdisciplinary projects requiring synthesizing knowledge from various scientific fields.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SKILLS SECTION
+       ========================================================================== -->
+  <section class="skills section reveal" id="skills">
+    <h2 class="section-title">My Skills</h2>
+    
+    <div class="skills-grid">
+      <!-- Frontend Card -->
+      <div class="glass-card skills-card">
+        <h3 class="skills-card-title"><i class="fa-solid fa-code"></i> Frontend &amp; Web</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">HTML / Semantic Web</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="95"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">CSS3 &amp; Responsive Layouts</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="85"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">JavaScript (ES6+)</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="80"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Core & Databases Card -->
+      <div class="glass-card skills-card">
+        <h3 class="skills-card-title"><i class="fa-solid fa-database"></i> Core CS &amp; Databases</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">SQL &amp; Database Management</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="85"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Mathematics &amp; Statistics</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="90"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">C/C++ &amp; Data Structures</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="75"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Qualities & Languages Card -->
+      <div class="glass-card skills-card">
+        <h3 class="skills-card-title"><i class="fa-solid fa-users"></i> Professional Qualities</h3>
+        <div class="skills-list" style="gap: 1.25rem;">
+          <div class="rating-item">
+            <span class="skill-name" style="font-size: 0.95rem; font-weight: 500;">Teamwork &amp; Collaboration</span>
+            <div class="rating-dots">
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+          
+          <div class="rating-item">
+            <span class="skill-name" style="font-size: 0.95rem; font-weight: 500;">Presentation Skills</span>
+            <div class="rating-dots">
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+          
+          <div class="rating-item">
+            <span class="skill-name" style="font-size: 0.95rem; font-weight: 500;">Problem-Solving</span>
+            <div class="rating-dots">
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot active"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+          
+          <div style="border-top: 1px solid var(--surface-border); padding-top: 1rem; margin-top: 0.2rem;">
+            <h4 style="font-size: 0.9rem; margin-bottom: 0.75rem; color: var(--text-secondary); font-weight: 600;">Languages</h4>
+            <div class="tags-list">
+              <span class="tag"><i class="fa-solid fa-language"></i> English</span>
+              <span class="tag"><i class="fa-solid fa-language"></i> Hindi</span>
+              <span class="tag"><i class="fa-solid fa-language"></i> Assamese</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROJECTS SECTION
+       ========================================================================== -->
+  <section class="projects section reveal" id="projects">
+    <h2 class="section-title">Academic Projects</h2>
+    
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <div class="glass-card project-card">
+        <div class="project-visual">
+          <div class="project-glow-effect"></div>
+          <!-- Custom SVG representation instead of image -->
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M35 50H65M50 35V65" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <circle cx="35" cy="50" r="3" fill="currentColor" />
+            <circle cx="65" cy="50" r="3" fill="currentColor" />
+          </svg>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">HTML5/CSS3</span>
+            <span class="project-tag">Vanilla JS</span>
+            <span class="project-tag">LocalStorage</span>
+          </div>
+          <h3 class="project-title">AuraChat Web client</h3>
+          <p class="project-desc">
+            A beautiful, clean real-time chat interface template featuring client-side configuration, glassmorphic layout, message state filters, and interactive emojis.
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Source</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Project 2 -->
+      <div class="glass-card project-card">
+        <div class="project-visual">
+          <div class="project-glow-effect"></div>
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="25" y="30" width="50" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M35 50H65M35 60H55" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M45 20L50 25L55 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">SQL</span>
+            <span class="project-tag">Database CLI</span>
+          </div>
+          <h3 class="project-title">DataPulse SQL Terminal</h3>
+          <p class="project-desc">
+            An interactive database explorer terminal for inspecting local relational database schemas, query analysis, and performance benchmarking.
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Source</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Project 3 -->
+      <div class="glass-card project-card">
+        <div class="project-visual">
+          <div class="project-glow-effect"></div>
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 35L50 20L75 35V65L50 80L25 65V35Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+            <circle cx="50" cy="50" r="10" fill="none" stroke="currentColor" stroke-width="2" />
+          </svg>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">JS ES6</span>
+            <span class="project-tag">CSS Grid</span>
+            <span class="project-tag">Web API</span>
+          </div>
+          <h3 class="project-title">AcademicVault Manager</h3>
+          <p class="project-desc">
+            A lightweight system dashboard template designed for students to track coursework milestones, exam timelines, and verify study credentials.
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Source</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT SECTION
+       ========================================================================== -->
+  <section class="contact section reveal" id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-header">
+          <h3>Let's Collaborate</h3>
+          <p>Whether you want to discuss a potential project, internship opportunity, or just want to chat about technology - feel free to reach out!</p>
+        </div>
+        
+        <div class="contact-list">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-details">
+              <h4>Email</h4>
+              <a href="mailto:sahil.saikia100@gmail.com" id="contact-email">sahil.saikia100@gmail.com</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-details">
+              <h4>Phone</h4>
+              <a href="tel:+919387515198" id="contact-phone">+91 9387515198</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-details">
+              <h4>Location</h4>
+              <p id="contact-location">Titabar, Jorhat, Assam, India - 785630</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-socials">
+          <a href="#" class="social-circle" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-circle" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-circle" aria-label="Twitter / X Profile"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+      
+      <!-- Contact Form -->
+      <form class="glass-card contact-form" id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="form-name">Name</label>
+          <input type="text" class="form-control" id="form-name" placeholder="John Doe" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="form-email">Email Address</label>
+          <input type="email" class="form-control" id="form-email" placeholder="john@example.com" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="form-subject">Subject</label>
+          <input type="text" class="form-control" id="form-subject" placeholder="Collaboration / Inquiry" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="form-message">Message</label>
+          <textarea class="form-control" id="form-message" placeholder="Hello Sahil, I would like to..." required></textarea>
+        </div>
+        
+        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;" id="form-submit-btn">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+        
+        <div class="form-status" id="form-status"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">Sahil<span class="gradient-text">.S</span></div>
+      <div class="footer-text">
+        &copy; <span id="current-year">2026</span> Sahil Saikia. Designed and built with passion.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
